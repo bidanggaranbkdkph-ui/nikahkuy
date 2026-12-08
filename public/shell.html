@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--HEAD_META-->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="css-app" rel="stylesheet" href="/app.css" media="not all">
+<link id="css-inv" rel="stylesheet" href="/inv.css" media="not all">
+<script>try{var t=localStorage.getItem("nk:theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<div id="gas-boot" style="min-height:100vh;display:grid;place-items:center;font:14px system-ui,sans-serif;color:#8a7f8c">Memuat...</div>
+<template id="tpl-home" data-body-class="ui">
+<header class="l-nav" id="nav">
+    <div class="l-nav-in">
+      <a class="logo" href="index.html" id="logo">nikahkuy</a>
+      <nav class="l-links" aria-label="Navigasi utama">
+        <a href="#tema">Tema</a><a href="#fitur">Fitur</a><a href="#harga">Harga</a><a href="#ulasan">Ulasan</a>
+      </nav>
+      <div class="l-nav-cta">
+        <a class="b b-sm b-ghost" href="dashboard.html">Dashboard</a>
+        <a class="b b-sm" href="builder.html" id="navCta">Buat Undangan</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-in">
+        <div class="hero-copy">
+          <span class="eyebrow-ui" id="eyebrow">Gratis 3 hari · tanpa kartu kredit</span>
+          <h1>Undangan pernikahan digital yang <em>terasa istimewa</em> sejak dibuka.</h1>
+          <p class="hero-sub">Pilih tema, isi data, dan lihat hasilnya langsung di layar HP. Lengkap dengan musik latar, animasi, link nama tamu, RSVP, dan amplop digital.</p>
+          <div class="hero-cta">
+            <a class="b b-lg" href="builder.html" id="heroCta">Mulai buat gratis</a>
+            <a class="b b-lg b-ghost" href="#tema">Lihat semua tema</a>
+          </div>
+          <div class="hero-proof">
+            <div><b id="proofThemes">24</b><span>tema siap pakai</span></div>
+            <div><b>&lt; 200 KB</b><span>per foto, dikompres otomatis</span></div>
+            <div id="proofPay"><b>QRIS · VA</b><span>bayar & aktif otomatis</span></div>
+          </div>
+        </div>
+        <div class="hero-demo">
+          <div class="phone-wrap" id="heroWrap"><div class="phone" id="heroPhone"><iframe id="heroFrame" title="Contoh undangan" loading="eager"></iframe></div></div>
+          <div class="hero-switch" id="heroSwitch" aria-label="Ganti tema contoh"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lsec alt" id="tema">
+      <div class="wrap">
+        <div class="lsec-head">
+          <span class="kicker">Galeri tema</span>
+          <h2>Satu data, banyak gaya</h2>
+          <p>Isi undangan disimpan terpisah dari tampilan, jadi Anda bisa berganti tema kapan saja tanpa mengetik ulang.</p>
+        </div>
+        <div class="filter-row"><div class="chips" id="catChips"></div></div>
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+
+    <section class="lsec" id="fitur">
+      <div class="wrap">
+        <div class="lsec-head">
+          <span class="kicker">Fitur</span>
+          <h2>Semua yang dibutuhkan, tanpa ribet</h2>
+          <p>Dirancang untuk dibuka di HP dengan sinyal pas-pasan: halaman ringan, foto kecil, musik hemat kuota.</p>
+        </div>
+        <div class="feat-grid" id="featGrid"></div>
+      </div>
+    </section>
+
+    <section class="lsec alt">
+      <div class="wrap">
+        <div class="lsec-head">
+          <span class="kicker">Cara kerja</span>
+          <h2>Siap disebar dalam 10 menit</h2>
+        </div>
+        <div class="steps">
+          <div class="step"><h3>Pilih tema</h3><p>24 tema dari floral, rustic, islami, adat Jawa, Minang &amp; Bengkulu, hingga mewah hitam-emas.</p></div>
+          <div class="step"><h3>Isi data & foto</h3><p>Nama, acara, foto, musik. Semua perubahan langsung terlihat di pratinjau HP.</p></div>
+          <div class="step"><h3>Publikasikan</h3><p>Pilih alamat undangan sendiri, mis. <code>nikahkuy.id/andi-siti</code>.</p></div>
+          <div class="step"><h3>Kirim ke tamu</h3><p>Link pribadi per tamu & pesan WhatsApp siap kirim. Pantau RSVP di dashboard.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lsec" id="harga">
+      <div class="wrap">
+        <div class="lsec-head">
+          <span class="kicker">Harga</span>
+          <h2>Bayar sesuai kebutuhan</h2>
+          <p>Pasangan membayar sekali per undangan. Vendor & WO berlangganan bulanan untuk banyak klien.</p>
+          <div style="margin-top:20px"><div class="seg" id="seg" role="tablist"><button type="button" class="on" data-t="b2c">Untuk pasangan</button><button type="button" data-t="b2b">Vendor & WO</button></div></div>
+        </div>
+        <div class="prices" id="prices"></div>
+        <p class="price-note">Pembayaran via QRIS, Virtual Account (BCA, BNI, BRI, Mandiri) & e-wallet. Paket aktif otomatis setelah pembayaran terkonfirmasi.</p>
+      </div>
+    </section>
+
+    <section class="lsec alt" id="ulasan">
+      <div class="wrap">
+        <div class="lsec-head"><span class="kicker">Ulasan pengunjung</span><h2 id="revTitle">Kata mereka tentang nikahkuy</h2><p>Rating dan komentar dari pengunjung, dibalas langsung oleh admin. Bagikan pengalaman Anda juga.</p></div>
+        <div id="reviews"><p class="rev-off">Memuat ulasan…</p></div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="cta-in">
+        <h2>Mulai undangan Anda hari ini</h2>
+        <p>Gratis untuk dicoba. Upgrade hanya bila Anda sudah suka hasilnya.</p>
+        <a class="b b-lg" href="builder.html">Buat undangan gratis</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot" id="siteFoot"></footer>
+</template>
+<template id="tpl-builder" data-body-class="ui studio-page">
+<header class="topbar" id="topbar"></header>
+  <div class="studio">
+    <nav class="tabs" id="tabs" aria-label="Bagian editor"></nav>
+    <main class="panel" id="panel"></main>
+    <section class="stage" id="stage" aria-label="Pratinjau langsung">
+      <button type="button" class="b b-icon stage-close" id="stageClose" aria-label="Tutup pratinjau"></button>
+      <div class="stage-label"><span class="dot"></span>PRATINJAU LANGSUNG · 9:16</div>
+      <div class="phone-wrap" id="phoneWrap">
+        <div class="phone" id="phone"><iframe id="frame" title="Pratinjau undangan"></iframe></div>
+      </div>
+      <div class="stage-tools" id="stageTools"></div>
+      <p class="stage-guest" id="stageGuest"></p>
+    </section>
+  </div>
+  <button type="button" class="b fab-preview" id="fab"></button>
+</template>
+<template id="tpl-dashboard" data-body-class="ui">
+<header class="topbar" id="topbar"></header>
+  <main class="dash" id="dash"></main>
+</template>
+<template id="tpl-invite" data-body-class="">
+<div id="app" class="app"><div class="boot"><span></span></div></div>
+</template>
+<script>window.BOOT = /*__BOOT__*/{};</script>
+<script src="/app.js"></script>
+</body>
+</html>
