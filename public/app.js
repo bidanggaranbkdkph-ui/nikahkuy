@@ -1190,7 +1190,8 @@ function mountBackdrop() {
   const img = new Image();
   img.alt = '';
   img.decoding = 'async';
-  img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(pelaminanSVG());
+  img.src = '/bg-pelaminan.webp';
+  img.onerror = () => { img.onerror = null; img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(pelaminanSVG()); };
   d.appendChild(img);
   document.body.appendChild(d);
 }

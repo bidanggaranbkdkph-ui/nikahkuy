@@ -1692,7 +1692,7 @@ export default {
     }
 
     // Aset statis langsung dari Cloudflare Pages ASSETS
-    if (p === '/app.js' || p === '/app.css' || p === '/inv.css' || p === '/favicon.svg' || p === '/favicon.ico' || p.startsWith('/assets/')) {
+    if (p === '/app.js' || p === '/app.css' || p === '/inv.css' || p === '/favicon.svg' || p === '/favicon.ico' || p === '/bg-pelaminan.webp' || p.startsWith('/assets/')) {
       return env.ASSETS.fetch(req);
     }
 
