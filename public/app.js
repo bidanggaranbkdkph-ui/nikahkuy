@@ -1,4 +1,4 @@
-/* nikahkuy — bundel klien Cloudflare Pages + D1 SQLite */
+/* nikahkuy — bundel klien Cloudflare Workers + D1 SQLite (44 tema) */
 (function () {
 'use strict';
 var __mods = {}, __cache = {}, __busy = {};
@@ -4576,6 +4576,148 @@ const THEMES = [
     colors: { bg: '#3a0d16', bg2: '#2a0910', surface: 'rgba(255,255,255,.05)', text: '#f8e8e4', muted: '#d1a7a6', accent: '#e2b27c', accent2: '#7a1f30', line: 'rgba(226,178,124,.35)', onAccent: '#2a0910', orn1: '#b5364f', orn2: '#6f8a64', orn3: '#f0c98f', orn4: '#e2b27c', pt1: '#b23a52', pt2: '#e88a9c' },
     fonts: { script: 'Qwigley', head: 'Playfair Display SC', body: 'Lora', gf: ['Qwigley', 'Playfair+Display+SC:wght@400;700', 'Lora:wght@400;500'] },
     ornament: 'floral', particle: 'petal', cover: 'arch', frame: 'oval', pattern: 'dots', patternOpacity: 0.14, scriptScale: 1.2,
+  }),
+
+  // ---------------- 20 tema premium terbaru & terpopuler ----------------
+  T({
+    id: 'mocha-mousse', name: 'Mocha Mousse', category: 'Modern', tier: 'premium',
+    desc: 'Tren warna mocha hangat & krem lembut yang tenang dan berkelas.',
+    colors: { bg: '#f7f2ec', bg2: '#ebe1d6', surface: 'rgba(255,252,248,.82)', text: '#423026', muted: '#856d5f', accent: '#9b7258', accent2: '#d9c2b0', line: '#e2d4c6', onAccent: '#ffffff', orn1: '#a67b60', orn2: '#c5a58d', orn3: '#e7d5c3', orn4: '#7d5943', pt1: '#caa992', pt2: '#eadbc9' },
+    fonts: { script: 'Allura', head: 'Cormorant Garamond', body: 'Plus Jakarta Sans', gf: ['Allura', 'Cormorant+Garamond:wght@400;500;600', 'Plus+Jakarta+Sans:wght@400;500;600'] },
+    ornament: 'gypsophila', particle: 'dust', cover: 'arch', frame: 'arch', pattern: 'linen', patternOpacity: 0.1, scriptScale: 1.05,
+  }),
+  T({
+    id: 'old-money-ivory', name: 'Old Money Ivory', category: 'Klasik', tier: 'premium',
+    desc: 'Gaya klasik bangsawan: putih gading, zaitun tua & tipografi editorial.',
+    colors: { bg: '#f9f6ef', bg2: '#eee8da', surface: 'rgba(255,253,247,.86)', text: '#262b22', muted: '#6b7062', accent: '#3d4f38', accent2: '#cfc4a8', line: '#dcd4c2', onAccent: '#f9f6ef', orn1: '#8f7d55', orn2: '#55684e', orn3: '#c8b68a', orn4: '#3d4f38', pt1: '#d4c6a3', pt2: '#f0e9d8' },
+    fonts: { script: 'Pinyon Script', head: 'Libre Caslon Display', body: 'EB Garamond', gf: ['Pinyon+Script', 'Libre+Caslon+Display', 'EB+Garamond:wght@400;500;600'] },
+    ornament: 'meander', particle: 'dust', cover: 'frame', frame: 'oval', pattern: 'linen', patternOpacity: 0.08, scriptScale: 0.95, radius: '4px', coverBorder: true,
+  }),
+  T({
+    id: 'quiet-luxury', name: 'Quiet Luxury', category: 'Modern', tier: 'premium',
+    desc: 'Minimalis eksklusif ala majalah editorial: greige lembut & arang.',
+    colors: { bg: '#f4f2ee', bg2: '#e7e3dc', surface: '#ffffff', text: '#22211f', muted: '#75716a', accent: '#2b2926', accent2: '#cfc9be', line: '#dcd7ce', onAccent: '#f4f2ee', orn1: '#8c8376', orn2: '#b5aea2', orn3: '#2b2926', orn4: '#59534b', pt1: '#c7c1b6', pt2: '#e6e2da' },
+    fonts: { script: 'Italiana', head: 'Bodoni Moda', body: 'Montserrat', gf: ['Italiana', 'Bodoni+Moda:wght@400;500;600', 'Montserrat:wght@300;400;500'] },
+    ornament: 'lines', particle: 'dust', cover: 'full', frame: 'rect', pattern: 'none', scriptScale: 0.85, radius: '2px',
+  }),
+  T({
+    id: 'olive-garden', name: 'Olive Garden', category: 'Rustic', tier: 'premium',
+    desc: 'Taman zaitun Mediterania: hijau olive, gading & sentuhan emas tipis.',
+    colors: { bg: '#f7f6ee', bg2: '#eae8d9', surface: 'rgba(255,255,248,.82)', text: '#2e3824', muted: '#6e7861', accent: '#556b2f', accent2: '#c9d1ae', line: '#d8dcc8', onAccent: '#ffffff', orn1: '#647a3b', orn2: '#8fa167', orn3: '#c9a959', orn4: '#465826', pt1: '#a2b37c', pt2: '#d8dfbe' },
+    fonts: { script: 'Alex Brush', head: 'Marcellus', body: 'Lora', gf: ['Alex+Brush', 'Marcellus', 'Lora:wght@400;500;600'] },
+    ornament: 'botanical', particle: 'leaves', cover: 'arch', frame: 'arch', pattern: 'leafy', patternOpacity: 0.08, scriptScale: 1.05,
+  }),
+  T({
+    id: 'butter-yellow', name: 'Butter Yellow', category: 'Floral', tier: 'premium',
+    desc: 'Kuning mentega pastel yang ceria, hangat & romantis seperti musim semi.',
+    colors: { bg: '#fffdf2', bg2: '#faf2d4', surface: 'rgba(255,255,250,.82)', text: '#4f4328', muted: '#8f805c', accent: '#c9972c', accent2: '#f7e199', line: '#efe3b8', onAccent: '#ffffff', orn1: '#e6b84c', orn2: '#94ad7a', orn3: '#fff3c4', orn4: '#b8861e', pt1: '#f9e08d', pt2: '#fff7d6' },
+    fonts: { script: 'Birthstone', head: 'Fraunces', body: 'Quicksand', gf: ['Birthstone', 'Fraunces:wght@400;500;600', 'Quicksand:wght@400;500;600'] },
+    ornament: 'tulip', particle: 'petal', cover: 'circle', frame: 'oval', pattern: 'dots', patternOpacity: 0.16, scriptScale: 1.08,
+  }),
+  T({
+    id: 'matcha-cream', name: 'Matcha Cream', category: 'Modern', tier: 'premium',
+    desc: 'Hijau matcha lembut & krem susu ala undangan minimalis Korea.',
+    colors: { bg: '#f4f7f1', bg2: '#e4ecde', surface: 'rgba(255,255,252,.82)', text: '#2e3d2b', muted: '#6b7e67', accent: '#628258', accent2: '#bfd4b4', line: '#d4e2cc', onAccent: '#ffffff', orn1: '#75966a', orn2: '#a6be9c', orn3: '#f5efe0', orn4: '#4e6b45', pt1: '#b8cfa9', pt2: '#e6f0df' },
+    fonts: { script: 'Allison', head: 'Nanum Myeongjo', body: 'Nunito Sans', gf: ['Allison', 'Nanum+Myeongjo:wght@400;700', 'Nunito+Sans:wght@300;400;600'] },
+    ornament: 'botanical', particle: 'leaves', cover: 'full', frame: 'arch', pattern: 'linen', patternOpacity: 0.09, scriptScale: 1.12,
+  }),
+  T({
+    id: 'sunda-siger', name: 'Sunda Siger', category: 'Tradisional', tier: 'premium',
+    desc: 'Anggunnya adat Sunda: putih suci, emas siger & ronce melati segar.',
+    colors: { bg: '#fcfaf5', bg2: '#f2ece0', surface: 'rgba(255,255,255,.85)', text: '#3d3324', muted: '#857761', accent: '#b88c32', accent2: '#e7d5aa', line: '#e6dcc5', onAccent: '#ffffff', orn1: '#c49a3d', orn2: '#8ea37e', orn3: '#ffffff', orn4: '#967022', pt1: '#ffffff', pt2: '#f5e6be' },
+    fonts: { script: 'Great Vibes', head: 'Cinzel', body: 'Lora', gf: ['Great+Vibes', 'Cinzel:wght@400;500;600', 'Lora:wght@400;500;600'] },
+    ornament: 'batik', particle: 'melati', cover: 'arch', frame: 'oval', pattern: 'kawung', patternOpacity: 0.09, scriptScale: 1.0,
+  }),
+  T({
+    id: 'adat-bugis', name: 'Adat Bugis', category: 'Tradisional', tier: 'premium', dark: true,
+    desc: 'Kemegahan sutera Makassar: merah marun, zamrud & benang emas.',
+    colors: { bg: '#3d0e18', bg2: '#2b0810', surface: 'rgba(255,236,198,.06)', text: '#fdf2df', muted: '#d8b798', accent: '#e5b64c', accent2: '#1f6350', line: 'rgba(229,182,76,.4)', onAccent: '#2b0810', orn1: '#e5b64c', orn2: '#2f826a', orn3: '#fff0c4', orn4: '#b38328', pt1: '#ffe69e', pt2: '#e5b64c' },
+    fonts: { script: 'Imperial Script', head: 'Cinzel Decorative', body: 'Cormorant Garamond', gf: ['Imperial+Script', 'Cinzel+Decorative:wght@400;700', 'Cormorant+Garamond:wght@400;500;600'] },
+    ornament: 'songket', particle: 'glitter', cover: 'frame', frame: 'gunungan', pattern: 'songket', patternOpacity: 0.12, radius: '4px', coverBorder: true,
+  }),
+  T({
+    id: 'batak-ulos', name: 'Batak Ulos', category: 'Tradisional', tier: 'premium', dark: true,
+    desc: 'Wibawa tenun ulos: hitam arang, merah ulos & garis emas geometris.',
+    colors: { bg: '#1b1616', bg2: '#120e0e', surface: 'rgba(255,240,230,.05)', text: '#f7ece6', muted: '#bfa89e', accent: '#c93b3b', accent2: '#d8ab4e', line: 'rgba(216,171,78,.35)', onAccent: '#ffffff', orn1: '#d8ab4e', orn2: '#c93b3b', orn3: '#f5dfa6', orn4: '#9e2a2a', pt1: '#f0cf82', pt2: '#e06363' },
+    fonts: { script: 'Corinthia', head: 'Cinzel', body: 'Montserrat', gf: ['Corinthia:wght@400;700', 'Cinzel:wght@400;500;600', 'Montserrat:wght@300;400;500'] },
+    ornament: 'songket', particle: 'sparkle', cover: 'frame', frame: 'rect', pattern: 'songket', patternOpacity: 0.11, scriptScale: 1.15, radius: '2px', coverBorder: true,
+  }),
+  T({
+    id: 'palembang-songket', name: 'Palembang Songket', category: 'Tradisional', tier: 'premium', dark: true,
+    desc: 'Nuansa agung Sriwijaya: merah delima pekat & kilau emas songket.',
+    colors: { bg: '#570d18', bg2: '#3f0811', surface: 'rgba(255,235,190,.06)', text: '#fff3df', muted: '#debba0', accent: '#f0c056', accent2: '#941c2d', line: 'rgba(240,192,86,.42)', onAccent: '#3f0811', orn1: '#f0c056', orn2: '#c98e2b', orn3: '#fff2cc', orn4: '#a8701c', pt1: '#ffe9a6', pt2: '#f0c056' },
+    fonts: { script: 'Italianno', head: 'Cinzel Decorative', body: 'Lora', gf: ['Italianno', 'Cinzel+Decorative:wght@400;700', 'Lora:wght@400;500;600'] },
+    ornament: 'songket', particle: 'glitter', cover: 'arch', frame: 'mihrab', pattern: 'songket', patternOpacity: 0.13, scriptScale: 1.2, radius: '6px',
+  }),
+  T({
+    id: 'betawi-glam', name: 'Betawi Glam', category: 'Tradisional', tier: 'premium',
+    desc: 'Meriah & elegan khas Betawi: krem hangat, merah marun & emas cerah.',
+    colors: { bg: '#fdf7ec', bg2: '#f5e7cf', surface: 'rgba(255,252,245,.85)', text: '#4a211c', muted: '#8f6257', accent: '#b83227', accent2: '#e6b84c', line: '#ebd4b0', onAccent: '#ffffff', orn1: '#d99f2b', orn2: '#b83227', orn3: '#f7dc88', orn4: '#8c2219', pt1: '#f2ca66', pt2: '#e37b6d' },
+    fonts: { script: 'Dancing Script', head: 'Playfair Display', body: 'Nunito', gf: ['Dancing+Script:wght@500;600', 'Playfair+Display:wght@400;500;600', 'Nunito:wght@300;400;600'] },
+    ornament: 'besurek', particle: 'sparkle', cover: 'arch', frame: 'arch', pattern: 'kawung', patternOpacity: 0.08, scriptScale: 0.95,
+  }),
+  T({
+    id: 'madinah-pearl', name: 'Madinah Pearl', category: 'Islami', tier: 'premium',
+    desc: 'Putih mutiara & emas pasir lembut dengan bingkai kubah syar’i.',
+    colors: { bg: '#fcfaf6', bg2: '#f1ebe0', surface: 'rgba(255,255,255,.86)', text: '#353129', muted: '#807869', accent: '#b38f48', accent2: '#dfd1b4', line: '#e5dcc9', onAccent: '#ffffff', orn1: '#c4a259', orn2: '#a8b59f', orn3: '#efe2be', orn4: '#917133', pt1: '#e6d3a3', pt2: '#ffffff' },
+    fonts: { script: 'Parisienne', head: 'Cormorant SC', body: 'Lora', gf: ['Parisienne', 'Cormorant+SC:wght@400;500;600', 'Lora:wght@400;500'] },
+    ornament: 'islamic', particle: 'sparkle', cover: 'arch', frame: 'mihrab', pattern: 'star8', patternOpacity: 0.09, scriptScale: 0.95,
+  }),
+  T({
+    id: 'andalusia-gold', name: 'Andalusia Gold', category: 'Islami', tier: 'premium', dark: true,
+    desc: 'Biru safir malam & mozaik emas bintang delapan ala istana Andalusia.',
+    colors: { bg: '#10213d', bg2: '#091529', surface: 'rgba(255,255,255,.05)', text: '#f4efe3', muted: '#a8b4cc', accent: '#e0b963', accent2: '#2d538a', line: 'rgba(224,185,99,.36)', onAccent: '#091529', orn1: '#e0b963', orn2: '#4d7bbd', orn3: '#f7e2a8', orn4: '#b38d3d', pt1: '#f7e2a8', pt2: '#e0b963' },
+    fonts: { script: 'Rouge Script', head: 'Cinzel', body: 'EB Garamond', gf: ['Rouge+Script', 'Cinzel:wght@400;500;600', 'EB+Garamond:wght@400;500'] },
+    ornament: 'islamic', particle: 'stars', cover: 'frame', frame: 'mihrab', pattern: 'star8', patternOpacity: 0.1, scriptScale: 1.05,
+  }),
+  T({
+    id: 'sunset-beach', name: 'Sunset Beach', category: 'Pantai', tier: 'premium',
+    desc: 'Senja tepi pantai: jingga peach, pasir hangat & ombak tenang.',
+    colors: { bg: '#fff7f0', bg2: '#fce6d4', surface: 'rgba(255,252,248,.82)', text: '#4a3128', muted: '#916e60', accent: '#d97252', accent2: '#f7c5a3', line: '#f2d4be', onAccent: '#ffffff', orn1: '#e69170', orn2: '#6fa9b8', orn3: '#f7cf86', orn4: '#bf5a3b', pt1: '#f9c79b', pt2: '#ffe7cc' },
+    fonts: { script: 'Satisfy', head: 'Fraunces', body: 'Quicksand', gf: ['Satisfy', 'Fraunces:wght@400;500;600', 'Quicksand:wght@400;500;600'] },
+    ornament: 'waves', particle: 'bubbles', cover: 'arch', frame: 'oval', pattern: 'waves', patternOpacity: 0.14, scriptScale: 0.95,
+  }),
+  T({
+    id: 'coral-reef', name: 'Coral Reef', category: 'Pantai', tier: 'premium',
+    desc: 'Koral lembut & biru toska jernih dengan ornamen kerang pantai.',
+    colors: { bg: '#f4fbfb', bg2: '#ddf1f2', surface: 'rgba(255,255,255,.82)', text: '#1d444a', muted: '#5a8187', accent: '#e07264', accent2: '#8fd1d4', line: '#c6e5e7', onAccent: '#ffffff', orn1: '#eb8f82', orn2: '#5cb5ba', orn3: '#f7d2a1', orn4: '#c95c4f', pt1: '#f5b3a9', pt2: '#a8dfe2' },
+    fonts: { script: 'Dancing Script', head: 'Josefin Sans', body: 'Quicksand', gf: ['Dancing+Script:wght@500;600', 'Josefin+Sans:wght@300;400;600', 'Quicksand:wght@400;500;600'] },
+    ornament: 'waves', particle: 'bubbles', cover: 'circle', frame: 'circle', pattern: 'waves', patternOpacity: 0.15, scriptScale: 0.92,
+  }),
+  T({
+    id: 'champagne-silk', name: 'Champagne Silk', category: 'Mewah', tier: 'premium',
+    desc: 'Sutra sampanye berkilau & emas pucat yang anggun dan bercahaya.',
+    colors: { bg: '#faf6ef', bg2: '#efe6d5', surface: 'rgba(255,253,249,.84)', text: '#3d3328', muted: '#857765', accent: '#b59254', accent2: '#e6d5b3', line: '#e3d6bc', onAccent: '#ffffff', orn1: '#c4a265', orn2: '#d9c59e', orn3: '#f5e6c4', orn4: '#96763c', pt1: '#e6d09c', pt2: '#fff4d6' },
+    fonts: { script: 'Luxurious Script', head: 'Cormorant Garamond', body: 'Montserrat', gf: ['Luxurious+Script', 'Cormorant+Garamond:wght@400;500;600', 'Montserrat:wght@300;400;500'] },
+    ornament: 'geo', particle: 'glitter', cover: 'frame', frame: 'hexagon', pattern: 'hexagons', patternOpacity: 0.09, scriptScale: 1.12,
+  }),
+  T({
+    id: 'velvet-emerald', name: 'Velvet Emerald', category: 'Mewah', tier: 'premium', dark: true,
+    desc: 'Beludru hijau zamrud pekat, marmer gelap & sentuhan emas art-deco.',
+    colors: { bg: '#09241d', bg2: '#051712', surface: 'rgba(255,255,255,.05)', text: '#f2ede0', muted: '#a3b8ae', accent: '#d9b566', accent2: '#1f5c4a', line: 'rgba(217,181,102,.34)', onAccent: '#09241d', orn1: '#d9b566', orn2: '#3d876f', orn3: '#f5e0a6', orn4: '#a8873f', pt1: '#f5e0a6', pt2: '#d9b566' },
+    fonts: { script: 'Monsieur La Doulaise', head: 'Cinzel', body: 'Montserrat', gf: ['Monsieur+La+Doulaise', 'Cinzel:wght@400;500;600', 'Montserrat:wght@300;400;500'] },
+    ornament: 'deco', particle: 'glitter', cover: 'full', frame: 'arch', pattern: 'marble', patternOpacity: 0.11, scriptScale: 1.15, radius: '4px', coverBorder: true,
+  }),
+  T({
+    id: 'espresso-gold', name: 'Espresso Gold', category: 'Mewah', tier: 'premium', dark: true,
+    desc: 'Cokelat espresso gelap & emas hangat untuk pesta malam yang intim.',
+    colors: { bg: '#211510', bg2: '#160d0a', surface: 'rgba(255,240,220,.05)', text: '#f6eadc', muted: '#bfa896', accent: '#d9aa62', accent2: '#5c3c2b', line: 'rgba(217,170,98,.35)', onAccent: '#160d0a', orn1: '#d9aa62', orn2: '#8c6244', orn3: '#f2d9a6', orn4: '#a87d3e', pt1: '#f2d9a6', pt2: '#d9aa62' },
+    fonts: { script: 'Herr Von Muellerhoff', head: 'Bodoni Moda', body: 'Lora', gf: ['Herr+Von+Muellerhoff', 'Bodoni+Moda:wght@400;500;600', 'Lora:wght@400;500'] },
+    ornament: 'deco', particle: 'sparkle', cover: 'frame', frame: 'rect', pattern: 'scales', patternOpacity: 0.08, scriptScale: 1.25, radius: '2px', coverBorder: true,
+  }),
+  T({
+    id: 'peony-blush', name: 'Peony Blush', category: 'Floral', tier: 'premium',
+    desc: 'Rangkaian bunga peony merah muda lembut dengan aksen emas muda.',
+    colors: { bg: '#fff6f8', bg2: '#fae4ea', surface: 'rgba(255,255,255,.8)', text: '#573340', muted: '#99717f', accent: '#c95c7c', accent2: '#f2bdd0', line: '#f0ced9', onAccent: '#ffffff', orn1: '#e68aa6', orn2: '#9cb59a', orn3: '#e8c47a', orn4: '#b04867', pt1: '#f4aec4', pt2: '#ffe0ea' },
+    fonts: { script: 'Ephesis', head: 'Playfair Display', body: 'Lato', gf: ['Ephesis', 'Playfair+Display:wght@400;500;600', 'Lato:wght@300;400;700'] },
+    ornament: 'floral', particle: 'sakura', cover: 'arch', frame: 'oval', pattern: 'dots', patternOpacity: 0.18, scriptScale: 1.08,
+  }),
+  T({
+    id: 'seoul-editorial', name: 'Seoul Editorial', category: 'Modern', tier: 'premium',
+    desc: 'Gaya majalah prewedding Korea: foto penuh, bingkai tipis & tipografi bersih.',
+    colors: { bg: '#fcfcfb', bg2: '#f0efeb', surface: '#ffffff', text: '#242423', muted: '#7a7974', accent: '#4a4742', accent2: '#d9d6ce', line: '#e3e1da', onAccent: '#ffffff', orn1: '#9c968b', orn2: '#c2bdb3', orn3: '#4a4742', orn4: '#6e6a63', pt1: '#d9d6ce', pt2: '#f0efeb' },
+    fonts: { script: 'Sacramento', head: 'Nanum Myeongjo', body: 'Plus Jakarta Sans', gf: ['Sacramento', 'Nanum+Myeongjo:wght@400;700', 'Plus+Jakarta+Sans:wght@400;500;600'] },
+    ornament: 'lines', particle: 'dust', cover: 'full', frame: 'rect', pattern: 'none', scriptScale: 1.05, radius: '2px',
   }),
 ];
 
